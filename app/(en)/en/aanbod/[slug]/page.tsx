@@ -3,9 +3,10 @@ import { notFound } from "next/navigation";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import AanbodDetail from "@/components/AanbodDetail";
-import { DEELBEELD, alleSlugs, vindAanbodItem } from "@/lib/dictionaries";
+import { alleSlugs, vindAanbodItem } from "@/lib/dictionaries";
+import { paginaMetadata } from "@/lib/metadata";
 
-const TAAL = "nl" as const;
+const TAAL = "en" as const;
 
 export function generateStaticParams() {
   return alleSlugs(TAAL).map((slug) => ({ slug }));
@@ -14,17 +15,12 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const item = vindAanbodItem(TAAL, params.slug);
   if (!item) return {};
-  return {
-    title: item.naam,
-    description: item.kort,
-    openGraph: {
-      title: item.naam,
-      description: item.kort,
-      type: "website",
-      locale: "nl_NL",
-      images: [{ url: DEELBEELD, width: 1200, height: 630, alt: item.naam }],
-    },
-  };
+  return paginaMetadata({
+    taal: TAAL,
+    route: `/aanbod/${item.slug}`,
+    titel: item.naam,
+    beschrijving: item.kort,
+  });
 }
 
 export default function Pagina({ params }: { params: { slug: string } }) {

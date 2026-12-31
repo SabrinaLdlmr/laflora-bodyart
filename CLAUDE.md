@@ -35,7 +35,9 @@ in plaats van een em-dash.
 afbeelding staat in `lib/dictionaries.ts` als `DEELBEELD` (`/beelden/laflora-deelbeeld.jpg`,
 1200 bij 630: de gouden roos met La Flora). Alle pagina's gebruiken die, ook de
 detailpagina's van het aanbod. **Nooit een foto van een kind als deelafbeelding.**
-Komt er een nieuwe pagina bij, geef die dan ook `openGraph` met `images` en `DEELBEELD` mee. `metadataBase` in `app/layout.tsx` volgt vanzelf het productiedomein.
+Komt er een nieuwe pagina bij, gebruik dan `paginaMetadata` uit `lib/metadata.ts`. Die
+regelt het deelbeeld, het vaste adres en de koppeling tussen de talen. Zet de pagina ook
+in `app/sitemap.ts`.
 
 **Positionering.** La Flora doet kleine, magische feestjes in sprookjessferen: maximaal
 acht kinderen in anderhalf uur. Het moet duidelijk blijven dat Jasmina niet beschikbaar
@@ -45,13 +47,14 @@ aantallen of een rij kinderen beloven.
 ## Meertaligheid
 
 De site is Nederlands en Engels. De teksten staan in `dictionaries/nl.json` en
-`dictionaries/en.json`. De Nederlandse pagina's staan onder `app/`, de Engelse onder
-`app/en/`. Een tekst aanpassen betekent dus bijna altijd: beide woordenboeken bijwerken,
+`dictionaries/en.json`. De Nederlandse pagina's staan onder `app/(nl)/`, de Engelse onder
+`app/(en)/en/`. Elke taal heeft een eigen `layout.tsx`, zodat de taalcode klopt. De mappen
+tussen haakjes zie je niet terug in het webadres. Een tekst aanpassen betekent dus bijna altijd: beide woordenboeken bijwerken,
 zodat de twee talen gelijk blijven lopen.
 
 ## Mappen
 
-- `app/` de pagina's (Next.js App Router), met `app/en/` als Engelse variant
+- `app/` de pagina's (Next.js App Router), met `app/(nl)/` en `app/(en)/en/` per taal
 - `components/` herbruikbare onderdelen
 - `dictionaries/` de teksten per taal
 - `lib/` hulpfuncties

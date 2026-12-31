@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/lib/metadata";
 
 /**
  * De robots.txt van de site. Zoekmachines en AI-crawlers mogen alle pagina's
@@ -14,5 +15,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: "/api/",
     },
+    sitemap: `${SITE_URL}/sitemap.xml`,
   };
 }
