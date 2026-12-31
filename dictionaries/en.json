@@ -387,6 +387,7 @@
     "kvk": "KvK 68314752",
     "rechten": "All rights reserved",
     "voorwaarden": "Terms and conditions",
+    "privacy": "Privacy",
     "gemaaktDoor": "Website made by"
   },
   "detail": {
@@ -477,6 +478,69 @@
         "kop": "10. Other",
         "tekst": [
           "Dutch law applies to these terms and all appointments. If you have a question or complaint, please contact me through the contact form on the website. Together we will always work it out."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "titel": "Privacy statement",
+    "beschrijving": "How La Flora Body Art handles your personal data.",
+    "terug": "Back to the homepage",
+    "bijgewerkt": "Last updated: December 2026",
+    "intro": "La Flora Body Art (Chamber of Commerce 68314752) is Jasmina's business. I handle your data with care and only ask for what I need. Here you can read what I keep, why and for how long. In case of any difference, the Dutch version applies.",
+    "secties": [
+      {
+        "kop": "1. The data I use",
+        "tekst": [
+          "When you fill in the contact form, I receive your name, your email address, the date and place you give and the text of your message.",
+          "When you book a session, I also use the data needed for that, such as your address and the details on the invoice.",
+          "To prevent misuse of the form, the website briefly checks the IP address a message comes from. It is not stored with your message."
+        ]
+      },
+      {
+        "kop": "2. What I use it for",
+        "tekst": [
+          "I use your data to answer your question, to make and carry out an appointment, and to arrange payment. I may do so because it is needed for our agreement, or to prepare it. I keep invoices because the law requires it.",
+          "I do not send newsletters and I never sell your data."
+        ]
+      },
+      {
+        "kop": "3. Data about children and health",
+        "tekst": [
+          "The form is meant for adults. Please only tell me what I need to know about your child for the session, such as their age.",
+          "If your child has sensitive skin or an allergy, I would like to know in advance. This is health data. I only use it with your permission and only to paint safely, and I delete it after the session."
+        ]
+      },
+      {
+        "kop": "4. Photos",
+        "tekst": [
+          "I never take photos of children. If you send me a photo yourself, I only use it on my website or social media if you give permission. You can withdraw that permission at any time, and I will then remove the photo."
+        ]
+      },
+      {
+        "kop": "5. Who processes the data",
+        "tekst": [
+          "For the website and email I work with Vercel (the website), Resend (sending the form) and Google (my mailbox). They only process your data to provide those services.",
+          "These are American companies, so your data may end up outside Europe. For this they use the safeguards required by European privacy law."
+        ]
+      },
+      {
+        "kop": "6. How long I keep it",
+        "tekst": [
+          "I delete messages that do not lead to a booking after a year at the latest. I keep invoices and the data that goes with them for seven years, because the Dutch tax authorities require it."
+        ]
+      },
+      {
+        "kop": "7. Cookies",
+        "tekst": [
+          "This website does not place cookies and does not keep visitor statistics. If you click through to Instagram, Instagram's rules apply."
+        ]
+      },
+      {
+        "kop": "8. Your rights",
+        "tekst": [
+          "You can always ask which data I have about you, and have it corrected, transferred or deleted. You can also object to its use, or withdraw your permission. Send me a message through the contact form on the website and I will reply within a month.",
+          "If we cannot work it out together, you can file a complaint with the Dutch Data Protection Authority, at autoriteitpersoonsgegevens.nl."
         ]
       }
     ]

@@ -1,9 +1,11 @@
 import Link from "next/link";
 import { getDictionary, pad, type Taal } from "@/lib/dictionaries";
 
-/** De pagina met algemene voorwaarden. De teksten staan in de woordenboeken onder "voorwaarden". */
-export default function Voorwaarden({ taal }: { taal: Taal }) {
-  const t = getDictionary(taal).voorwaarden;
+type Props = { taal: Taal; soort: "voorwaarden" | "privacy" };
+
+/** Een pagina met alleen tekst. De teksten staan in de woordenboeken onder "voorwaarden" en "privacy". */
+export default function Tekstpagina({ taal, soort }: Props) {
+  const t = getDictionary(taal)[soort];
 
   return (
     <main className="detail">

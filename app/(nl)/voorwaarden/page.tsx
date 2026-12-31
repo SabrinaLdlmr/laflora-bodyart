@@ -1,6 +1,6 @@
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
-import Voorwaarden from "@/components/Voorwaarden";
+import Tekstpagina from "@/components/Tekstpagina";
 import { getDictionary } from "@/lib/dictionaries";
 import { paginaMetadata } from "@/lib/metadata";
 
@@ -18,7 +18,7 @@ export default function Pagina() {
   return (
     <>
       <Nav taal={TAAL} />
-      <Voorwaarden taal={TAAL} />
+      <Tekstpagina taal={TAAL} soort="voorwaarden" />
       <Footer taal={TAAL} />
     </>
   );

@@ -7,7 +7,12 @@ import { SITE_URL, taalversies } from "@/lib/metadata";
  * vanzelf in. Een nieuwe losse pagina voeg je hieronder toe aan `routes`.
  */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const routes = ["/", ...alleSlugs("nl").map((slug) => `/aanbod/${slug}`), "/voorwaarden"];
+  const routes = [
+    "/",
+    ...alleSlugs("nl").map((slug) => `/aanbod/${slug}`),
+    "/voorwaarden",
+    "/privacy",
+  ];
   const talen: Taal[] = ["nl", "en"];
 
   return routes.flatMap((route) =>

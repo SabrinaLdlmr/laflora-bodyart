@@ -18,6 +18,7 @@ export default function Footer({ taal }: { taal: Taal }) {
           ·{" "}
           {t.footer.kvk && <>{t.footer.kvk} · </>}
           <Link href={pad(taal, "/voorwaarden")}>{t.footer.voorwaarden}</Link> ·{" "}
+          <Link href={pad(taal, "/privacy")}>{t.footer.privacy}</Link> ·{" "}
           {new Date().getFullYear()} {t.footer.rechten}
         </p>
         <p className="footer__maker">

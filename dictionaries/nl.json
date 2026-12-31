@@ -387,6 +387,7 @@
     "kvk": "KvK 68314752",
     "rechten": "Alle rechten voorbehouden",
     "voorwaarden": "Algemene voorwaarden",
+    "privacy": "Privacy",
     "gemaaktDoor": "Website gemaakt door"
   },
   "detail": {
@@ -477,6 +478,69 @@
         "kop": "10. Overig",
         "tekst": [
           "Op deze voorwaarden en alle afspraken is Nederlands recht van toepassing. Heb je een vraag of klacht, neem dan contact met me op via het contactformulier op de website. Samen komen we er altijd uit."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "titel": "Privacyverklaring",
+    "beschrijving": "Hoe La Flora Body Art omgaat met je persoonsgegevens.",
+    "terug": "Terug naar de homepage",
+    "bijgewerkt": "Laatst bijgewerkt: december 2026",
+    "intro": "La Flora Body Art (KvK 68314752) is de onderneming van Jasmina. Ik ga zorgvuldig om met je gegevens en vraag alleen wat ik nodig heb. Hier lees je wat ik bewaar, waarom en hoe lang.",
+    "secties": [
+      {
+        "kop": "1. Welke gegevens ik gebruik",
+        "tekst": [
+          "Vul je het contactformulier in, dan ontvang ik je naam, je e-mailadres, de datum en plek die je doorgeeft en de tekst van je bericht.",
+          "Boek je een sessie, dan gebruik ik ook de gegevens die daarvoor nodig zijn, zoals je adres en de gegevens op de factuur.",
+          "Om misbruik van het formulier te voorkomen, kijkt de website kort naar het IP-adres waar een bericht vandaan komt. Dat wordt niet bij je bericht bewaard."
+        ]
+      },
+      {
+        "kop": "2. Waarvoor ik ze gebruik",
+        "tekst": [
+          "Ik gebruik je gegevens om je vraag te beantwoorden, een afspraak te maken en uit te voeren, en de betaling te regelen. Dat mag omdat het nodig is voor onze afspraak, of om die voor te bereiden. Facturen bewaar ik omdat de wet dat vraagt.",
+          "Ik stuur geen nieuwsbrieven en verkoop je gegevens nooit."
+        ]
+      },
+      {
+        "kop": "3. Gegevens over kinderen en gezondheid",
+        "tekst": [
+          "Het formulier is bedoeld voor volwassenen. Vertel over je kind alleen wat ik voor de sessie moet weten, zoals de leeftijd.",
+          "Heeft je kind een gevoelige huid of een allergie, dan hoor ik dat graag vooraf. Dat zijn gezondheidsgegevens. Ik gebruik ze alleen met jouw toestemming en alleen om veilig te kunnen schilderen, en verwijder ze na de sessie."
+        ]
+      },
+      {
+        "kop": "4. Foto's",
+        "tekst": [
+          "Ik maak nooit foto's van kinderen. Stuur je mij zelf een foto, dan gebruik ik die alleen op mijn website of social media als je daar toestemming voor geeft. Die toestemming kun je altijd intrekken, dan haal ik de foto weg."
+        ]
+      },
+      {
+        "kop": "5. Wie de gegevens verwerkt",
+        "tekst": [
+          "Voor de website en de mail werk ik met Vercel (de website), Resend (het versturen van het formulier) en Google (mijn mailbox). Zij verwerken je gegevens alleen om die diensten te leveren.",
+          "Dit zijn Amerikaanse bedrijven, dus je gegevens kunnen buiten Europa terechtkomen. Zij gebruiken daarvoor de waarborgen die de Europese privacywet vraagt."
+        ]
+      },
+      {
+        "kop": "6. Hoe lang ik ze bewaar",
+        "tekst": [
+          "Berichten die niet tot een boeking leiden, verwijder ik uiterlijk na een jaar. Facturen en de gegevens die daarbij horen bewaar ik zeven jaar, omdat de Belastingdienst dat vraagt."
+        ]
+      },
+      {
+        "kop": "7. Cookies",
+        "tekst": [
+          "Deze website plaatst geen cookies en houdt geen bezoekersstatistieken bij. Klik je door naar Instagram, dan gelden de regels van Instagram."
+        ]
+      },
+      {
+        "kop": "8. Jouw rechten",
+        "tekst": [
+          "Je mag altijd vragen welke gegevens ik van je heb, en ze laten aanpassen, overdragen of verwijderen. Je mag ook bezwaar maken tegen het gebruik ervan, of toestemming intrekken. Stuur me een bericht via het contactformulier op de website, dan reageer ik binnen een maand.",
+          "Kom je er met mij niet uit, dan kun je een klacht indienen bij de Autoriteit Persoonsgegevens, via autoriteitpersoonsgegevens.nl."
         ]
       }
     ]
